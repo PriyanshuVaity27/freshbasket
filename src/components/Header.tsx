@@ -21,3 +21,5 @@ import {
      { label: "Deals", icon: Tag, href: "/deals" },
      { label: "Contact", icon: Phone, href: "/contact" },
    ];
+
+export default navItems
